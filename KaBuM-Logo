@@ -1,0 +1,5 @@
+“<div class="flex items-center">
+    <span class="font-black italic text-3xl tracking-tighter cursor-default">
+        <span class="text-[#FF6500]">&gt;&gt;</span><span class="text-black dark:text-white transition-colors duration-300">KaBuM</span><span class="text-[#FF6500]">!</span>
+    </span>
+</div>”
